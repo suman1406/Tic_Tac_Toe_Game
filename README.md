@@ -1,56 +1,25 @@
-# Tic Tac Toe
+# Tic Tac Toe — Flutter
 
-This is a simple Tic Tac Toe game built with Flutter.
+A small local two-player board game made in Flutter to practice stateful widgets and game-state logic. Players alternate placing X and O on the 3×3 grid.
 
-## Getting Started
+## Implementation
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+- `lib/main.dart`: app setup, `GameScreen`, board state, turn handling and win/tie checks.
+- `assets/`: included image assets.
+- `pubspec.yaml`: Flutter dependency and asset declarations.
+- `test/`: starter test scaffold.
 
-### Prerequisites
+The game checks all rows, columns and both diagonals after a move. A filled board without a winner yields a tie. The outcome dialog offers a reset, returning the board to the starting state.
 
-- Flutter SDK
-- Dart SDK
-- Android Studio or VS Code
+## Run locally
 
-### Installation
+Install Flutter and a Dart SDK compatible with the manifest (Dart >=3.3.4 <4.0.0):
 
-1. Clone the repo
-   ```bash
-   git clone https://github.com/suman1406/Tic_Tac_Toe_Game.git
-   ```
-2. Navigate to the project directory
-   ```bash
-   cd Tic_Tac_Toe_Game
-   ```
-3. Install dependencies
-   ```bash
-   flutter pub get
-   ```
-4. Run the app
-   ```bash
-   flutter run
-   ```
+```bash
+flutter pub get
+flutter run
+```
 
-## Usage
+For local validation use `flutter analyze` and `flutter test`, and manually check wins, ties, occupied cells and reset behavior. There is no online multiplayer or AI opponent in this codebase. Runtime builds and tests were not performed in this documentation update.
 
-The game starts with player 'X'. Tap on the grid to make a move. The game alternates between 'X' and 'O'. The first player to get three of their marks in a row (up, down, across, or diagonally) is the winner. When all squares are full, the game is over. If no player has won by the time all squares are full, the game is a tie.
-
-## Contributing
-
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
-## Contact
-
-Suman Panigrahi - psuman7155@gmail.com
-
-Project Link: [https://github.com/suman1406/Tic_Tac_Toe_Game](https://github.com/suman1406/Tic_Tac_Toe_Game)
+See [LICENSE](LICENSE) for the existing license.
